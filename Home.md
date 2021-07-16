@@ -47,3 +47,10 @@ v10.5.0
 root@voip:~# npm -v
 6.1.0
 ```
+
+
+
+##  Install node-red 
+```
+npm install -g --unsafe-perm node-red
+```
