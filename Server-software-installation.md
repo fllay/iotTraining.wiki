@@ -155,3 +155,36 @@ root@voip:~# pm2 list
 │ 0  │ node-red           │ fork     │ 0    │ online    │ 0%       │ 77.0mb   │
 └────┴────────────────────┴──────────┴──────┴───────────┴──────────┴──────────┘
 ```
+
+
+##Install MQTT Broker
+Install ```mosquitto``` using apt
+```
+sudo apt update -y && sudo apt install mosquitto mosquitto-clients -y
+```
+
+```
+root@voip:~# sudo apt update -y && sudo apt install mosquitto mosquitto-clients -y
+```
+
+Verify that ```mosquitto``` is running
+
+```
+sudo systemctl status mosquitto
+```
+```
+root@voip:~# sudo systemctl status mosquitto
+● mosquitto.service - LSB: mosquitto MQTT v3.1 message broker
+   Loaded: loaded (/etc/init.d/mosquitto; generated)
+   Active: active (running) since Wed 2021-07-14 22:52:48 +07; 2min 32s ago
+     Docs: man:systemd-sysv-generator(8)
+    Tasks: 1 (limit: 1151)
+   CGroup: /system.slice/mosquitto.service
+           └─5133 /usr/sbin/mosquitto -c /etc/mosquitto/mosquitto.conf
+
+Jul 14 22:52:48 voip systemd[1]: Starting LSB: mosquitto MQTT v3.1 message broker...
+Jul 14 22:52:48 voip mosquitto[5127]:  * Starting network daemon: mosquitto
+Jul 14 22:52:48 voip mosquitto[5127]:    ...done.
+Jul 14 22:52:48 voip systemd[1]: Started LSB: mosquitto MQTT v3.1 message broker.
+
+```
