@@ -17,9 +17,19 @@ ssh root@203.150.243.118
 ```
 Verify nvm installation and install nodejs
 ```
+nvm --version 
+```
+```
 root@voip:~#  nvm --version 
 0.35.2
+```
+Install node js
+```
+nvm install 10.5
+```
 
+```
+```
 root@voip:~# nvm install 10.5
 Downloading and installing node v10.5.0...
 Downloading https://nodejs.org/dist/v10.5.0/node-v10.5.0-linux-x64.tar.xz...
