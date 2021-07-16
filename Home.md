@@ -1,0 +1,26 @@
+## Install nodejs on the server 
+
+```
+sudo apt-get update
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.2/install.sh | bash
+exit
+
+ssh root@203.150.243.118
+
+root@voip:~#  nvm --version 
+0.35.2
+
+root@voip:~# nvm install 10.5
+Downloading and installing node v10.5.0...
+Downloading https://nodejs.org/dist/v10.5.0/node-v10.5.0-linux-x64.tar.xz...
+######################################################################### 100.0%
+Computing checksum with sha256sum
+Checksums matched!
+Now using node v10.5.0 (npm v6.1.0)
+Creating default alias: default -> 10.5 (-> v10.5.0)
+
+root@voip:~# node -v
+v10.5.0
+root@voip:~# npm -v
+6.1.0
+```
