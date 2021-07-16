@@ -1,12 +1,22 @@
 ## Install nodejs on the server 
 
+Type this commands at prompt
 ```
 sudo apt-get update
+```
+```
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.2/install.sh | bash
+```
+exit from shell
+```
 exit
-
+```
+Reconnect to server
+```
 ssh root@203.150.243.118
-
+```
+Verify nvm installation and install nodejs
+```
 root@voip:~#  nvm --version 
 0.35.2
 
