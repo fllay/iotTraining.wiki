@@ -107,3 +107,51 @@ root@voip:~# pm2 start /root/.nvm/versions/node/v10.5.0/bin/node-red -- -v
 └────┴────────────────────┴──────────┴──────┴───────────┴──────────┴──────────┘
 
 ```
+
+
+Save ```node-red``` service and start at boot
+```
+pm2 save
+```
+```
+root@voip:~# pm2 save
+[PM2] Saving current process list...
+[PM2] Successfully saved in /root/.pm2/dump.pm2
+```
+
+Start node-red at boot
+
+```
+pm2 startup 
+```
+
+```
+root@voip:~# pm2 startup 
+[PM2] Init System found: systemd
+Platform systemd
+Template
+
+:
+:
++---------------------------------------+
+[PM2] Freeze a process list on reboot via:
+$ pm2 save
+
+[PM2] Remove init script via:
+$ pm2 unstartup systemd
+
+```
+Verify that node-red process is running
+
+```
+pm2 list
+```
+
+```
+root@voip:~# pm2 list
+┌────┬────────────────────┬──────────┬──────┬───────────┬──────────┬──────────┐
+│ id │ name               │ mode     │ ↺    │ status    │ cpu      │ memory   │
+├────┼────────────────────┼──────────┼──────┼───────────┼──────────┼──────────┤
+│ 0  │ node-red           │ fork     │ 0    │ online    │ 0%       │ 77.0mb   │
+└────┴────────────────────┴──────────┴──────┴───────────┴──────────┴──────────┘
+```
